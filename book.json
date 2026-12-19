@@ -1,0 +1,27 @@
+{
+  "slug": "graphical-models-decision-support",
+  "title": "Machine Learning and Probabilistic Graphical Models for Decision Support Systems",
+  "subtitle": "",
+  "name": "Machine Learning and Probabilistic Graphical Models for Decision Support Systems",
+  "year": 2022,
+  "isbn": "978-1-032-03948-0",
+  "ebook": "978-1-003-18988-6",
+  "doi": "10.1201/9781003189886",
+  "publisher": "CRC Press",
+  "series": "",
+  "status": "Published",
+  "due": "",
+  "kind": "Edited book",
+  "people": [
+    "Kim Phuc Tran"
+  ],
+  "role": "Editor",
+  "url": "https://www.routledge.com/Machine-Learning-and-Probabilistic-Graphical-Models-for-Decision-Support/Tran/p/book/9781032039480",
+  "question": "What is a second sensor reading worth?",
+  "topic": "Bayesian evidence",
+  "description": "Sensor A has raised an alarm. Sensor B sometimes copies A, and otherwise takes an independent reading given the defect state. Find the highest fee worth paying for the new information.",
+  "study": "Compare the second reading with a fee of 0.50 cost units. When does its expected value fall below this fee?",
+  "lab_id": "10",
+  "repository": "https://github.com/kimphuctran/graphical-models-decision-support",
+  "lab_url": "https://kimphuctran.github.io/graphical-models-decision-support/"
+}
