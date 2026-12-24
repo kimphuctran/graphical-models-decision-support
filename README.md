@@ -1,5 +1,7 @@
 # Machine Learning and Probabilistic Graphical Models for Decision Support Systems
 
+**English** · [Français](README.fr.md) · [Nederlands](README.nl.md) · [Tiếng Việt](README.vi.md)
+
 Editor · Kim Phuc Tran  
 CRC Press · 2022
 
